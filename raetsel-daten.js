@@ -6,6 +6,7 @@
 // Szenarien ohne Eintrag (Rollen wie Titanic oder Tschernobyl) bleiben immer offen.
 // Neue Szenarien: Eintrag ergänzen, check_neu.py prüft ihn.
 window.RAETSEL_DATEN = {
+  'claude-monet': { name: 'Claude Monet', kurz: 'Monet', namen: ['Oscar-Claude Monet', 'Claude Monet', 'Monet', 'Claude'], falsch: ['Armand Guillaumin', 'Albert Lebourg', 'Jean-Louis Forain'], zusatz: ['Seerosenteichs'] },
   'rokeya-sakhawat-hussain': { name: 'Rokeya Sakhawat Hussain', kurz: 'Rokeya', namen: ['Rokeya Sakhawat Hussain', 'Begum Rokeya', 'Rokeya', 'Sakhawat Hussain', 'Sakhawat'], falsch: ['Khujista Akhtar Banu', 'Sarojini Naidu', 'Pandita Ramabai'], zusatz: ['Sultana'] },
   'kleopatra': { name: 'Kleopatra', kurz: 'Kleopatra', namen: ['Kleopatra VII.', 'Kleopatra'], falsch: ['Berenike IV.', 'Salome Alexandra', 'Zenobia'] },
   'wangari-maathai': { name: 'Wangari Maathai', kurz: 'Maathai', namen: ['Wangari Maathai', 'Wangari', 'Maathai'], falsch: ['Grace Ogot', 'Phoebe Asiyo', 'Wambui Otieno'] },

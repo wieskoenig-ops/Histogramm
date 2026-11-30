@@ -30,7 +30,8 @@ const Kalender = (function() {
   // Optional: text (eigener Satz statt „Heute beginnt/endet …“), s (passende Szenarien, darf fehlen) und punkte (Standard 80).
   // Seit 17.11.2026 wählen Anlässe nicht mehr das Tagesrätsel, sie erscheinen nur als „Übrigens: …“.
   const EREIGNISSE = [
-    { von: '2026-11-09', bis: '2026-11-20', name: 'die Weltklimakonferenz COP31 in Antalya', s: ['paris-2015', 'wangari-maathai', 'rachel-carson', 'james-lovelock'] }
+    { von: '2026-11-09', bis: '2026-11-20', name: 'die Weltklimakonferenz COP31 in Antalya', s: ['paris-2015', 'wangari-maathai', 'rachel-carson', 'james-lovelock'] },
+    { von: '2026-12-05', bis: '2026-12-05', name: 'der 100. Todestag von Claude Monet', s: ['claude-monet'] }
   ];
 
   // Geburts- und Todestage von Persönlichkeiten OHNE eigenes Histogramm, nur für „Übrigens: …“.

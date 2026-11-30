@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Wer in deinem Beruf gesehen und gekauft werden will, muss an einer Jury vorbei. Sie hat dich schon mehrmals abgewiesen. Wie kommst du an ein Publikum?">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Histogramm">
+<meta property="og:title" content="Histogramm — Claude Monet">
+<meta property="og:description" content="Wer in deinem Beruf gesehen und gekauft werden will, muss an einer Jury vorbei. Sie hat dich schon mehrmals abgewiesen. Wie kommst du an ein Publikum?">
+<meta property="og:url" content="https://histogramm.me/claude-monet.html">
+<meta property="og:image" content="https://histogramm.me/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Histogramm — Claude Monet">
+<meta name="twitter:description" content="Wer in deinem Beruf gesehen und gekauft werden will, muss an einer Jury vorbei. Sie hat dich schon mehrmals abgewiesen. Wie kommst du an ein Publikum?">
+<meta name="twitter:image" content="https://histogramm.me/og-image.png">
+<title>Histogramm — Claude Monet</title>
+<style>
+  :root {
+    --ink: #1a1814; --ink-muted: #5a574f; --ink-faint: #a09d94;
+    --paper: #f7f4ef; --paper-warm: #ede9e0;
+    --amber: #c4780a; --amber-light: #faeeda; --amber-dark: #7a4906;
+    --border: rgba(26,24,20,0.12); --border-strong: rgba(26,24,20,0.28);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font-family: 'Georgia', serif; min-height: 100vh; overflow-x: hidden; }
+  body::before { content: ''; position: fixed; top:0; left:0; right:0; bottom:0;
+    background-image: repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(26,24,20,0.035) 79px, rgba(26,24,20,0.035) 80px);
+    pointer-events: none; z-index: 0; }
+  header { position: relative; z-index: 1; border-bottom: 1px solid var(--border-strong); padding: 1.5rem 2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+  .site-name { text-decoration: none; font-size: 1rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-muted); }
+  .back-link { font-size: 0.8rem; color: var(--ink-faint); text-decoration: none; }
+  .back-link:hover { color: var(--amber-dark); }
+  .hero { position: relative; z-index: 1; text-align: center; padding: 5rem 2rem 3rem; }
+  .date-stamp { font-size: clamp(2.4rem, 7vw, 5rem); font-weight: normal; letter-spacing: -0.02em; line-height: 1; color: var(--ink); margin-bottom: 0.4rem; }
+  .date-stamp span { color: var(--amber); }
+  .location-stamp { font-size: 1rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2.5rem; }
+  .hero-question { font-size: 1.35rem; color: var(--ink); max-width: 560px; margin: 0 auto; line-height: 1.55; font-style: italic; }
+  .progress-bar { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; gap: 0.75rem; padding: 1.5rem 2rem; }
+  .progress-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border-strong); transition: background 0.3s; }
+  .progress-dot.active { background: var(--amber); }
+  .progress-dot.done { background: var(--ink-muted); }
+  .progress-label { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0.5rem; }
+  main { position: relative; z-index: 1; max-width: 680px; margin: 0 auto; padding: 0 2rem 6rem; }
+  .scene { border: 1px solid var(--border-strong); border-radius: 2px; overflow: hidden; margin-bottom: 2rem; }
+  .scene-header { background: var(--ink); color: var(--paper); padding: 0.75rem 1.25rem; display: flex; align-items: center; justify-content: space-between; }
+  .scene-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.6; }
+  .scene-time { font-size: 0.8rem; font-family: 'Courier New', monospace; opacity: 0.8; }
+  .scene-body { background: white; padding: 1.75rem 1.5rem; line-height: 1.75; font-size: 1rem; color: var(--ink); border-bottom: 1px solid var(--border); }
+  .scene-body p + p { margin-top: 1rem; }
+  .scene-role { background: var(--amber-light); padding: 1rem 1.5rem; font-size: 1.15rem; color: var(--amber-dark); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.75rem; }
+  .role-label { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; opacity: 0.8; font-weight: bold; }
+  .wiki-link { display: inline-block; margin-top: 1rem; font-size: 0.82rem; color: var(--amber-dark); text-decoration: none; border-bottom: 1px solid var(--amber); padding-bottom: 1px; }
+  .wiki-link:hover { opacity: 0.75; }
+  .decisions-heading { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1rem; padding-top: 0.25rem; }
+  .decision-option { display: block; width: 100%; text-align: left; background: white; border: 1px solid var(--border-strong); border-radius: 2px; padding: 1rem 1.25rem; margin-bottom: 0.65rem; cursor: pointer; font-family: 'Georgia', serif; font-size: 0.95rem; color: var(--ink); line-height: 1.5; transition: border-color 0.15s, background 0.15s; position: relative; }
+  .decision-option:hover { border-color: var(--amber); background: var(--amber-light); }
+  .decision-option.selected { border-color: var(--amber); background: var(--amber-light); }
+  .decision-option.selected::after { content: '✓'; position: absolute; right: 1.25rem; top: 50%; transform: translateY(-50%); color: var(--amber); font-size: 1rem; }
+  .option-letter { display: inline-block; width: 1.4rem; font-size: 0.7rem; letter-spacing: 0.05em; color: var(--ink-faint); vertical-align: middle; margin-right: 0.25rem; }
+  .cta-row { margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+  .btn-primary { background: var(--ink); color: var(--paper); border: none; border-radius: 2px; padding: 0.8rem 2rem; font-family: 'Georgia', serif; font-size: 0.9rem; letter-spacing: 0.05em; cursor: pointer; transition: background 0.15s; }
+  .btn-primary:hover { background: #2e2b25; }
+  .btn-primary:disabled { opacity: 0.35; cursor: default; }
+  .cta-hint { font-size: 0.8rem; color: var(--ink-faint); font-style: italic; }
+  .result-panel { display: none; margin-top: 2rem; border: 1px solid var(--border-strong); border-radius: 2px; overflow: hidden; }
+  .result-panel.visible { display: block; }
+  .result-header { background: var(--paper-warm); border-bottom: 1px solid var(--border); padding: 0.75rem 1.25rem; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-muted); }
+  .result-body { background: white; padding: 1.25rem 1.5rem; }
+  .result-title { font-size: 1rem; color: var(--ink); margin-bottom: 1rem; font-style: italic; }
+  .bar-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem; font-size: 0.85rem; }
+  .bar-label { width: 1.5rem; color: var(--ink-faint); font-size: 0.7rem; flex-shrink: 0; text-align: center; }
+  .bar-track { flex: 1; height: 24px; background: var(--paper-warm); border-radius: 1px; overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; background: var(--ink-muted); transition: width 0.8s ease; border-radius: 1px; }
+  .bar-fill.highlight { background: var(--amber); }
+  .bar-pct { width: 2.8rem; text-align: right; font-size: 0.8rem; color: var(--ink-muted); font-family: 'Courier New', monospace; flex-shrink: 0; }
+  .bar-pct.highlight { color: var(--amber-dark); font-weight: bold; }
+  .result-narrative { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: 0.9rem; line-height: 1.7; color: var(--ink); }
+  .share-row { margin-top: 1.25rem; display: flex; align-items: center; gap: 0.75rem; }
+  .share-text { background: var(--paper-warm); border: 1px solid var(--border); border-radius: 2px; padding: 0.5rem 0.85rem; font-family: 'Courier New', monospace; font-size: 0.75rem; color: var(--ink-muted); flex: 1; }
+  .btn-share { background: none; border: 1px solid var(--border-strong); border-radius: 2px; padding: 0.5rem 1rem; font-family: 'Georgia', serif; font-size: 0.8rem; color: var(--ink); cursor: pointer; white-space: nowrap; transition: border-color 0.15s; }
+  .btn-share:hover { border-color: var(--amber); color: var(--amber-dark); }
+  .next-day-btn { display: none; width: 100%; background: none; border: 1px solid var(--border-strong); border-radius: 2px; padding: 1rem; font-family: 'Georgia', serif; font-size: 0.9rem; color: var(--ink-muted); cursor: pointer; margin-top: 1rem; transition: all 0.15s; letter-spacing: 0.05em; }
+  .next-day-btn:hover { border-color: var(--amber); color: var(--amber-dark); }
+  .next-day-btn.visible { display: block; }
+  .epilog { display: none; text-align: center; padding: 3rem 1.5rem; border: 1px solid var(--border-strong); border-radius: 2px; background: white; }
+  .epilog.visible { display: block; }
+  .epilog-date { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1.5rem; }
+  .epilog-title { font-size: 1.6rem; color: var(--ink); margin-bottom: 1.25rem; line-height: 1.3; }
+  .epilog-body { font-size: 0.95rem; line-height: 1.8; color: var(--ink-muted); max-width: 500px; margin: 0 auto 2rem; }
+  .epilog-cta { font-size: 0.8rem; color: var(--ink-faint); font-style: italic; margin-top: 1.5rem; }
+  .epilog-cta a { color: var(--amber-dark); }
+  footer { position: relative; z-index: 1; border-top: 1px solid var(--border); padding: 1.5rem 2rem; text-align: center; font-size: 0.75rem; color: var(--ink-faint); letter-spacing: 0.05em; }
+  @media (max-width: 600px) { header { padding: 1rem; } .hero { padding: 3rem 1.25rem 2rem; } main { padding: 0 1.25rem 4rem; } .date-stamp { font-size: 2.4rem; } }
+</style>
+<script src="streak.js"></script>
+</head>
+<body>
+
+<header>
+  <a class="site-name" href="index.html">Histogramm</a>
+  <a class="back-link" href="index.html">← Alle Histogramme</a>
+</header>
+
+<div class="hero">
+  <div class="date-stamp">Paris, <span>1873</span></div>
+  <div class="location-stamp">Ein Atelier, eine Jury und wenig Geld</div>
+  <p class="hero-question">Wer in deinem Beruf gesehen und gekauft werden will, muss an einer Jury vorbei. Sie hat dich schon mehrmals abgewiesen. Wie kommst du an ein Publikum?</p>
+</div>
+
+<div class="progress-bar" id="progressBar">
+  <span class="progress-label">Tag</span>
+  <div class="progress-dot active" id="dot1"></div>
+  <div class="progress-dot" id="dot2"></div>
+  <div class="progress-dot" id="dot3"></div>
+</div>
+
+<main>
+  <!-- MOMENT 1 -->
+  <div id="day1">
+    <div class="scene">
+      <div class="scene-header">
+        <span class="scene-label">Moment 1 · Die Jury</span>
+        <span class="scene-time">Paris, Dezember 1873</span>
+      </div>
+      <div class="scene-body">
+        <p>Du bist Anfang dreißig, Maler, und hast eine Familie zu versorgen. Du malst am liebsten im Freien, mit raschen Strichen. Wer Bilder verkaufen will, muss in den Salon, die große jährliche Ausstellung. Dort entscheidet eine Jury, und sie hat dich schon mehrmals abgewiesen. Viele Käufer rühren nichts an, was abgelehnt wurde.</p>
+        <p>Ein Händler hat dir zuletzt einiges abgekauft, doch seit der Wirtschaftskrise dieses Jahres kann er kaum noch zahlen. Befreundete Maler stehen ähnlich da. Eigene Wege kosten Miete und Beiträge und können im Spott enden. Der gewohnte Weg hängt vom Urteil anderer ab.</p>
+      </div>
+      <div class="scene-role">
+        <span class="role-label">Deine Rolle</span>
+        <span>Claude Monet, Maler</span>
+      </div>
+    </div>
+
+    <div class="decisions-heading">Deine Entscheidung</div>
+    <button class="decision-option" onclick="selectOption(1, 'A', this)"><span class="option-letter">A</span>Du reichst weiter beim Salon ein und wählst dafür Bilder, die der Jury näher liegen, denn dort sind die Käufer.</button>
+    <button class="decision-option" onclick="selectOption(1, 'B', this)"><span class="option-letter">B</span>Du bietest mit zwei, drei Freunden eure Bilder in einer öffentlichen Versteigerung an, um rasch an Geld zu kommen.</button>
+    <button class="decision-option" onclick="selectOption(1, 'C', this)"><span class="option-letter">C</span>Du gründest mit Kollegen eine Genossenschaft, die auf eigene Kosten und ganz ohne Jury Bilder ausstellt.</button>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="submitBtn1" onclick="submitDay(1)" disabled>Entscheiden →</button>
+      <span class="cta-hint" id="hint1">Wähle eine Option</span>
+    </div>
+    <div class="result-panel" id="result1">
+      <div class="result-header">So hat die Welt entschieden — Moment 1</div>
+      <div class="result-body">
+        <p class="result-title" id="result1Title"></p>
+        <div id="bars1"></div>
+        <div class="result-narrative" id="narrative1"></div>
+        <div class="share-row">
+          <div class="share-text" id="shareText1"></div>
+          <button class="btn-share" onclick="copyShare(1)">Teilen</button>
+        </div>
+      </div>
+    </div>
+    <button class="next-day-btn" id="nextDay1" onclick="goToDay(2)">Weiter — Die Augen →</button>
+  </div>
+
+  <!-- MOMENT 2 -->
+  <div id="day2" style="display:none">
+    <div class="scene">
+      <div class="scene-header">
+        <span class="scene-label">Moment 2 · Die Augen</span>
+        <span class="scene-time">Normandie, September 1922</span>
+      </div>
+      <div class="scene-body">
+        <p>Fast fünf Jahrzehnte später. Du bist 81 und arbeitest an riesigen Wandbildern, die du dem französischen Staat vertraglich zugesagt hast. Doch der graue Star hat dein Sehen schwer getrübt: Rechts erkennst du fast nur noch Licht, links bleibt dir wenig. Farben verschwimmen, du verlässt dich auf die Beschriftung der Tuben.</p>
+        <p>Ein Augenarzt rät zur Operation. Dein alter Freund, ein früherer Regierungschef, drängt ebenfalls. Zwei bekannte Kunstschaffende sahen nach solchen Eingriffen nicht besser. Tropfen, die die Pupille weiten, haben dir gerade etwas Erleichterung verschafft, wie lange, weiß niemand.</p>
+      </div>
+      <div class="scene-role">
+        <span class="role-label">Deine Rolle</span>
+        <span>Claude Monet, Maler</span>
+      </div>
+    </div>
+
+    <div class="decisions-heading">Deine Entscheidung</div>
+    <button class="decision-option" onclick="selectOption(2, 'A', this)"><span class="option-letter">A</span>Du lässt das schlechtere Auge operieren und nimmst Monate der Erholung und das Risiko eines Fehlschlags in Kauf.</button>
+    <button class="decision-option" onclick="selectOption(2, 'B', this)"><span class="option-letter">B</span>Du bleibst bei den Tropfen und deiner festen Farbordnung und malst mit dem verbliebenen Sehen weiter, solange es geht.</button>
+    <button class="decision-option" onclick="selectOption(2, 'C', this)"><span class="option-letter">C</span>Du legst den Pinsel endgültig weg, lässt die Augen unberührt und übergibst die Tafeln so, wie sie heute sind.</button>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="submitBtn2" onclick="submitDay(2)" disabled>Entscheiden →</button>
+      <span class="cta-hint" id="hint2">Wähle eine Option</span>
+    </div>
+    <div class="result-panel" id="result2">
+      <div class="result-header">So hat die Welt entschieden — Moment 2</div>
+      <div class="result-body">
+        <p class="result-title" id="result2Title"></p>
+        <div id="bars2"></div>
+        <div class="result-narrative" id="narrative2"></div>
+        <div class="share-row">
+          <div class="share-text" id="shareText2"></div>
+          <button class="btn-share" onclick="copyShare(2)">Teilen</button>
+        </div>
+      </div>
+    </div>
+    <button class="next-day-btn" id="nextDay2" onclick="goToDay(3)">Weiter — Das Versprechen →</button>
+  </div>
+
+  <!-- MOMENT 3 -->
+  <div id="day3" style="display:none">
+    <div class="scene">
+      <div class="scene-header">
+        <span class="scene-label">Moment 3 · Das Versprechen</span>
+        <span class="scene-time">Normandie, Januar 1925</span>
+      </div>
+      <div class="scene-body">
+        <p>Nach dem Waffenstillstand von 1918 hast du dem Staat Bilder deines Seerosenteichs als Geschenk angeboten, 1922 hast du den Vertrag beim Notar unterschrieben. In Paris werden dafür eigens Säle hergerichtet. Dein Freund Clemenceau hat sich persönlich dafür eingesetzt. Die Verwaltung wartet auf die Lieferung.</p>
+        <p>Du bist 84. Seit den Augenoperationen quälen dich verfälschte Farben und ungewohnte Brillengläser, die Arbeit stockt. Viele Tafeln genügen dir nicht. Gibst du sie her, bleiben sie so für immer an der Wand. Behältst du sie, stehst du vor dem Land und deinem Freund als wortbrüchig da.</p>
+      </div>
+      <div class="scene-role">
+        <span class="role-label">Deine Rolle</span>
+        <span>Claude Monet, Maler</span>
+      </div>
+    </div>
+
+    <div class="decisions-heading">Deine Entscheidung</div>
+    <button class="decision-option" onclick="selectOption(3, 'A', this)"><span class="option-letter">A</span>Du lieferst die Tafeln, die du für gelungen hältst, noch in diesem Jahr und erklärst den Rest für nicht vollendbar.</button>
+    <button class="decision-option" onclick="selectOption(3, 'B', this)"><span class="option-letter">B</span>Du bittest um ein weiteres Jahr ohne feste Zusage zum Umfang, probierst neue Brillen aus und arbeitest an allen Tafeln weiter.</button>
+    <button class="decision-option" onclick="selectOption(3, 'C', this)"><span class="option-letter">C</span>Du ziehst die Schenkung zurück, solange du lebst, und bietest an, dem Staat seine bisherigen Auslagen zu ersetzen.</button>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="submitBtn3" onclick="submitDay(3)" disabled>Entscheiden →</button>
+      <span class="cta-hint" id="hint3">Wähle eine Option</span>
+    </div>
+    <div class="result-panel" id="result3">
+      <div class="result-header">So hat die Welt entschieden — Moment 3</div>
+      <div class="result-body">
+        <p class="result-title" id="result3Title"></p>
+        <div id="bars3"></div>
+        <div class="result-narrative" id="narrative3"></div>
+        <div class="share-row">
+          <div class="share-text" id="shareText3"></div>
+          <button class="btn-share" onclick="copyShare(3)">Teilen</button>
+        </div>
+      </div>
+    </div>
+    <button class="next-day-btn" id="nextDay3" onclick="showEpilog()">Epilog lesen →</button>
+  </div>
+
+  <!-- EPILOG -->
+  <div class="epilog" id="epilog">
+    <div class="known" id="known"></div>
+    <div class="epilog-date">Paris, 1927</div>
+    <div class="epilog-title">Er gab die Bilder nicht mehr aus der Hand. Nach seinem Tod kamen sie nach Paris.</div>
+    <div class="epilog-body">
+      <p>Der Bruch hielt nicht. Im Lauf des Jahres 1925 sah Monet wieder besser, nahm die Arbeit auf und versöhnte sich mit Clemenceau. Die großen Tafeln behielt er trotzdem bei sich und arbeitete weiter an ihnen. Er starb am 5. Dezember 1926 in Giverny, vor hundert Jahren in diesem Dezember.</p>
+      <p style="margin-top:1rem">Im Mai 1927 wurden die Seerosen in zwei ovalen Sälen der Orangerie in Paris eröffnet, das Publikum blieb zunächst spärlich. Erst in den 1950er Jahren wurde das Spätwerk neu entdeckt. Und aus dem Spott über die Schau von 1874 war längst der Name einer Kunstrichtung geworden: Impressionismus, nach Monets Bild „Impression, Sonnenaufgang“.</p>
+    </div>
+    <button class="btn-primary" onclick="location.href='index.html#weiter'" style="margin: 0 auto; display:block">Nächstes Histogramm →</button>
+    <p style="text-align:center; margin-top:0.75rem"><a href="index.html" style="font-size:0.8rem; color:var(--ink-faint)">oder alle Histogramme ansehen</a></p>
+    <p style="margin-top:1.5rem"><a class="wiki-link" href="https://de.wikipedia.org/wiki/Claude_Monet" target="_blank" rel="noopener">Mehr zu Claude Monet auf Wikipedia →</a></p>
+    <p style="text-align:center; margin-top:1.75rem; font-size:0.78rem; color:var(--ink-faint)">Fehler entdeckt? <a href="fehler.html?s=claude-monet" style="color:var(--ink-muted)">Melden</a></p>
+  </div>
+</main>
+
+<footer>Histogramm — Wie hättest du entschieden? &nbsp;·&nbsp; © 2026</footer>
+
+<script>
+const state = { selections: {}, justifications: {} };
+const API_BASE = 'https://histogrammapi.wieskoenig.workers.dev';
+const SCENARIO_PREFIX = 'claude-monet';
+
+const results = {
+  1: {
+    A: { pct: 30, label: "Weiter beim Salon eingereicht" },
+    B: { pct: 15, label: "Bilder versteigert" },
+    C: { pct: 55, label: "Eigene Ausstellung ohne Jury" },
+    historical: 'C',
+    narratives: {
+      A: "Dafür sprach viel: Der Salon zog Hunderttausende an, und eine Annahme hob die Preise. Auch Manet, den viele junge Maler bewunderten, hielt ihn für den einzigen Weg zum Erfolg und blieb der Gruppenschau fern. Der Preis wäre Anpassung gewesen, ohne Garantie: Die Jury konnte auch zahmere Bilder zurückweisen. Wer es versuchte, wartete jedes Mal ein Jahr auf die nächste Gelegenheit.",
+      B: "Eine Versteigerung bringt in wenigen Tagen Bargeld und braucht keine Jury. Genau diesen Weg probierten Maler aus diesem Kreis 1875 im Pariser Auktionshaus Drouot. Das Risiko liegt im Preis: Mitten in einer Wirtschaftskrise und ohne bekannten Namen können Zuschläge weit unter Wert fallen, und diese Zahlen sind dann öffentlich.",
+      C: "Genau das tat Monet: Er gehörte im Dezember 1873 zu den Gründern einer Genossenschaft von Künstlern, die am 15. April 1874 im früheren Atelier des Fotografen Nadar ohne Jury ausstellte. Rund 3500 Menschen kamen, ein Kritiker spottete, und Ende 1874 wurde die verschuldete Gesellschaft aufgelöst."
+    }
+  },
+  2: {
+    A: { pct: 56, label: "Operation gewagt" },
+    B: { pct: 36, label: "Mit Tropfen weitergemalt" },
+    C: { pct: 8, label: "Pinsel weggelegt" },
+    historical: 'A',
+    narratives: {
+      A: "Genau das tat Monet: Anfang 1923, mit 82 Jahren, ließ er das rechte Auge operieren, im Sommer folgte ein weiterer kleiner Eingriff. Die Erholung fiel ihm schwer, er klagte über einen Blaustich und verzerrtes Sehen und haderte zunächst mit dem Entschluss. Erst mit neuen, getönten Gläsern besserte sich sein Sehen nach und nach. Das linke Auge ließ er nicht operieren.",
+      B: "Das schonte ihn vor dem Messer, das er fürchtete: Die Eingriffe bei Honoré Daumier und Mary Cassatt waren schlecht ausgegangen. Schon 1913 hatte er eine Operation abgelehnt und sich jahrelang mit beschrifteten Tuben, fester Palette und Strohhut beholfen. Die Tropfen wirkten allerdings nur kurz, und der graue Star schreitet fort. Die großen Wandbilder wären mit immer weniger Farbsehen entstanden.",
+      C: "Wer aufhört, riskiert weder das Auge noch Bilder, die er mit getrübtem Blick verdirbt, und der Staat bekäme verlässlich, was vorhanden ist. Dagegen sprach, dass die Tafeln nach eigenem Maßstab noch nicht fertig waren. Der Verzicht auf jede Behandlung hätte zudem auch den Alltag getroffen, denn unbehandelt führt ein grauer Star mit der Zeit zu weitgehendem Sehverlust."
+    }
+  },
+  3: {
+    A: { pct: 30, label: "Gelungene Tafeln geliefert" },
+    B: { pct: 52, label: "Um Aufschub gebeten" },
+    C: { pct: 18, label: "Schenkung zurückgezogen" },
+    historical: 'C',
+    narratives: {
+      A: "Eine Teillieferung hätte dem Staat etwas Sichtbares gegeben und den Freund vor einer Blamage bewahrt. Die Säle waren allerdings auf ein zusammenhängendes Ensemble hin geplant, das im Vertrag von 1922 beschrieben war. Man hätte neu verhandeln, womöglich umbauen müssen. Und jede abgegebene Tafel wäre der Korrektur entzogen gewesen, gerade als sich das Sehen noch ändern konnte.",
+      B: "Aufschub ist der Weg, der am wenigsten zerbricht: Er hält das Versprechen aufrecht und lässt Zeit, passende Gläser zu finden. Die Geduld war aber strapaziert. Die Verwaltung hatte schon Geld in die Säle gesteckt, und der Leiter der Kunstverwaltung, Paul Léon, hatte 1924 Clemenceau gebeten, auf die Lieferung hinzuwirken. Ohne zugesagten Umfang hätte der Staat kaum planen können.",
+      C: "Genau das tat Monet: Am 6. Januar 1925 schrieb er Clemenceau, solange er lebe, werde die versprochene Schenkung nicht ausgeführt, und bot an, den Staat zu entschädigen. Er sei zu nichts mehr gut. Clemenceau antwortete schon am nächsten Tag empört, ein Künstler dürfe sein Ehrenwort nicht brechen, und sah ihre Freundschaft verletzt."
+    }
+  }
+};
+
+const sceneNames = { 1: "Die Jury", 2: "Die Augen", 3: "Das Versprechen" };
+const scenarioTitle = "Histogramm Claude Monet 1873";
+
+function buildShareText(day, letter, pct) {
+  const info = results[day][letter];
+  const isHistorical = letter === results[day].historical;
+  const suffix = isHistorical ? " — wie er." : ".";
+  return `${scenarioTitle} · ${sceneNames[day]}: ${letter} (${pct}%) · ${info.label}${suffix}`;
+}
+
+function selectOption(day, letter, btn) {
+  const options = btn.parentElement.querySelectorAll('.decision-option');
+  options.forEach(o => o.classList.remove('selected'));
+  btn.classList.add('selected');
+  state.selections[day] = letter;
+  document.getElementById('submitBtn' + day).disabled = false;
+  document.getElementById('hint' + day).textContent = '';
+}
+
+async function submitDay(day) {
+  const letter = state.selections[day];
+  if (!letter) return;
+  const prefix = SCENARIO_PREFIX + '-moment' + day;
+
+  const submitBtn = document.getElementById('submitBtn' + day);
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Wird gezählt …';
+
+  const options = ['A', 'B', 'C'];
+  let counts = { A: 0, B: 0, C: 0 };
+
+  try {
+    await fetch(`${API_BASE}/vote?key=${prefix}-${letter}`, { method: 'POST' });
+    const res = await fetch(`${API_BASE}/results?prefix=${prefix}&_=${Date.now()}`);
+    const data = await res.json();
+    counts = { A: data.A || 0, B: data.B || 0, C: data.C || 0 };
+  } catch (err) {
+    console.error('API nicht erreichbar, Fallback genutzt', err);
+    const fb = results[day];
+    counts = { A: fb.A.pct, B: fb.B.pct, C: fb.C.pct };
+  }
+
+  const total = counts.A + counts.B + counts.C;
+  const pct = {};
+  options.forEach(opt => { pct[opt] = total > 0 ? Math.round((counts[opt] / total) * 100) : 0; });
+
+  const labels = results[day];
+  const narratives = results[day].narratives;
+
+  let barsHtml = '';
+  options.forEach(opt => {
+    const isChosen = opt === letter;
+    barsHtml += `
+      <div class="bar-row">
+        <span class="bar-label">${opt}</span>
+        <div class="bar-track"><div class="bar-fill ${isChosen ? 'highlight' : ''}" style="width:${pct[opt]}%"></div></div>
+        <span class="bar-pct ${isChosen ? 'highlight' : ''}">${pct[opt]}%</span>
+      </div>`;
+  });
+
+  const majorityOpt = options.reduce((a, b) => pct[a] > pct[b] ? a : b);
+  const isMajority = letter === majorityOpt;
+  const chosenLabel = labels[letter].label;
+  const titleText = total > 0
+    ? (isMajority ? `Du hast wie die Mehrheit entschieden — ${pct[letter]}% haben "${chosenLabel}" gewählt. (${total} Stimmen)`
+                  : `Du hast gegen die Mehrheit entschieden — nur ${pct[letter]}% haben "${chosenLabel}" gewählt. (${total} Stimmen)`)
+    : `Du bist die erste Stimme. Schau später wieder vorbei.`;
+
+  document.getElementById('result' + day + 'Title').textContent = titleText;
+  document.getElementById('bars' + day).innerHTML = barsHtml;
+  const narrEl = document.getElementById('narrative' + day);
+  narrEl.textContent = narratives[letter];
+  // Bei einer anderen Wahl zusätzlich erzählen, was historisch tatsächlich geschah.
+  const hist = results[day].historical;
+  if (hist && hist !== letter && narratives[hist]) {
+    let t = results[day].fact || narratives[hist].replace(/^Genau das (?:tat|taten|geschah|ist überliefert)\b[^:.—]{0,60}(?::|\.|\s—)\s*/, '');
+    t = t.charAt(0).toUpperCase() + t.slice(1);
+    const p = document.createElement('p');
+    p.style.marginTop = '0.9rem';
+    const b = document.createElement('strong');
+    b.textContent = 'Was tatsächlich geschah: ';
+    p.appendChild(b);
+    p.appendChild(document.createTextNode(t));
+    narrEl.appendChild(p);
+  }
+  document.getElementById('shareText' + day).textContent = buildShareText(day, letter, pct[letter]);
+  document.getElementById('result' + day).classList.add('visible');
+  setTimeout(() => document.getElementById('result' + day).scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+  submitBtn.textContent = 'Entscheiden →';
+  const nextBtn = document.getElementById('nextDay' + day);
+  if (nextBtn) nextBtn.classList.add('visible');
+  updateProgress(day);
+}
+
+function updateProgress(day) {
+  for (let i = 1; i <= 3; i++) {
+    const dot = document.getElementById('dot' + i);
+    if (i < day + 1) dot.classList.add('done');
+    if (i === day + 1) dot.classList.add('active');
+  }
+}
+
+function goToDay(day) {
+  document.getElementById('day' + (day - 1)).style.opacity = '0.6';
+  const next = document.getElementById('day' + day);
+  next.style.display = 'block';
+  setTimeout(() => next.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  const dot = document.getElementById('dot' + day);
+  if (dot) dot.classList.add('active');
+}
+
+function showEpilog() {
+  Streak.markPlayed('claude-monet');
+  document.getElementById('epilog').classList.add('visible');
+  setTimeout(() => document.getElementById('epilog').scrollIntoView({ behavior: 'smooth' }), 50);
+}
+
+function copyShare(day) {
+  const text = document.getElementById('shareText' + day).textContent + '\nhttps://histogramm.me' + location.pathname;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector(`#result${day} .btn-share`);
+    btn.textContent = 'Kopiert ✓';
+    setTimeout(() => { btn.textContent = 'Teilen'; }, 2000);
+  });
+}
+</script>
+<script src="known.js"></script>
+<script>Known.init({ prefix: SCENARIO_PREFIX, q: 'Kanntest du Claude Monet, bevor du gespielt hast?', story: false });</script>
+<script src="raetsel-daten.js"></script>
+<script src="raetsel.js"></script>
+</body>
+</html>

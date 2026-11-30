@@ -1067,6 +1067,14 @@ window.KALENDER_DATEN = [
 "name": "Astrid Lindgren"
 },
 {
+"s": "claude-monet",
+"t": "geburt",
+"m": 11,
+"d": 14,
+"y": 1840,
+"name": "Claude Monet"
+},
+{
 "s": "leibniz",
 "t": "tod",
 "m": 11,
@@ -1115,6 +1123,14 @@ window.KALENDER_DATEN = [
 "d": 4,
 "y": 1993,
 "name": "Frank Zappa"
+},
+{
+"s": "claude-monet",
+"t": "tod",
+"m": 12,
+"d": 5,
+"y": 1926,
+"name": "Claude Monet"
 },
 {
 "s": "mandela",
