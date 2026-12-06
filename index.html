@@ -1375,19 +1375,19 @@
       c.classList.add('raetsel');
       c.setAttribute('href', slug + '.html?raetsel' + (imListe ? '' : '&tdt'));
       const t = c.querySelector('.card-title');
-      if (t) t.textContent = 'Wer war’s?';
+      if (t) t.textContent = 'Was tust du?';
       const sw = Raetsel.schwaerzer(slug);
       const teaser = c.querySelector('.card-teaser');
       if (teaser && sw) teaser.textContent = sw(teaser.textContent);
       const cta = c.querySelector('.card-cta');
-      if (cta) cta.textContent = imListe ? 'Rätseln →' : 'Jetzt rätseln →';
+      if (cta) cta.textContent = imListe ? 'Entscheiden →' : 'Jetzt entscheiden →';
       if (!imListe) {
         const r = document.getElementById('dailyReason');
         if (sw && !r.hidden) r.textContent = sw(r.textContent);
         const label = document.getElementById('dailyLabel');
         label.textContent = label.textContent.replace('Histogramm des Tages', 'Rätsel des Tages');
         const note = document.getElementById('dailyNote');
-        if (!note.hidden) note.textContent = 'Drei Entscheidungen, dann die Frage: Wer war’s? Heute rätseln alle dasselbe.';
+        if (!note.hidden) note.textContent = 'Drei Entscheidungen, am Ende die Frage: Wer war’s? Heute spielen alle dasselbe.';
       }
     });
     const ll = document.getElementById('listLabel');

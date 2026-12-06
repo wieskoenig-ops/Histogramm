@@ -217,7 +217,7 @@ const Raetsel = (() => {
     if (hero) {
       const b = document.createElement('div');
       b.className = 'raetsel-banner';
-      b.textContent = 'Rätselmodus · Wer war’s? Drei Entscheidungen, dann rätst du die Person';
+      b.textContent = 'Drei Entscheidungen. Am Ende die Frage: Wer war’s?';
       hero.appendChild(b);
     }
     document.title = 'Histogramm — Wer war’s?';
