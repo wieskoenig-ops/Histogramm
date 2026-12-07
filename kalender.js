@@ -7,7 +7,7 @@ const Kalender = (function() {
   // Wiederkehrende Aktions- und Gedenktage mit Themenbezug (Monat, Tag).
   // Ernste Gedenktage (z. B. 27. Januar, 9. November) bewusst NICHT aufnehmen.
   const AKTIONSTAGE = [
-    { m: 2,  d: 11, name: 'der Internationale Tag der Frauen und Mädchen in der Wissenschaft', s: ['marie-curie', 'lise-meitner', 'rosalind-franklin', 'rachel-carson'] },
+    { m: 2,  d: 11, name: 'der Internationale Tag der Frauen und Mädchen in der Wissenschaft', s: ['marie-curie', 'lise-meitner', 'rosalind-franklin', 'rachel-carson', 'ada-lovelace'] },
     { m: 3,  d: 8,  name: 'der Internationale Frauentag', s: ['rosa-parks', 'wangari-maathai', 'marie-curie', 'rosa-luxemburg', 'astrid-lindgren', 'frida-kahlo', 'kate-sheppard', 'lise-meitner', 'rosalind-franklin', 'rachel-carson'] },
     { m: 3,  d: 21, name: 'der Internationale Tag gegen Rassismus', s: ['rosa-parks', 'mandela', 'peter-norman', 'cassius-clay'] },
     { m: 4,  d: 7,  name: 'der Weltgesundheitstag', s: ['semmelweis', 'robert-koch', 'alexander-fleming'] },
@@ -48,7 +48,6 @@ const Kalender = (function() {
     { name: 'Martin Luther King', wer: 'Bürgerrechtler', geb: '1929-01-15', tod: '1968-04-04' },
     { name: 'Charlie Chaplin', wer: 'Filmemacher', geb: '1889-04-16', tod: '1977-12-25' },
     { name: 'John Lennon', wer: 'Musiker', geb: '1940-10-09', tod: '1980-12-08' },
-    { name: 'Ada Lovelace', wer: 'Mathematikerin', geb: '1815-12-10' },
     { name: 'Franz Kafka', wer: 'Schriftsteller', geb: '1883-07-03', tod: '1924-06-03' },
     { name: 'Alexander von Humboldt', wer: 'Naturforscher', geb: '1769-09-14', tod: '1859-05-06' },
     { name: 'Marlene Dietrich', wer: 'Schauspielerin', geb: '1901-12-27', tod: '1992-05-06' },

@@ -785,6 +785,15 @@ window.KALENDER_DATEN = [
 "name": "Ignaz Semmelweis"
 },
 {
+"s": "ada-lovelace",
+"t": "moment",
+"m": 8,
+"d": 14,
+"y": 1843,
+"n": 3,
+"txt": "14. August 1843"
+},
+{
 "s": "coco-chanel",
 "t": "geburt",
 "m": 8,
@@ -1018,14 +1027,6 @@ window.KALENDER_DATEN = [
 "name": "Rosa Parks"
 },
 {
-"s": "james-cook",
-"t": "geburt",
-"m": 10,
-"d": 27,
-"y": 1728,
-"name": "James Cook"
-},
-{
 "s": "kuba-krise",
 "t": "moment",
 "m": 10,
@@ -1041,6 +1042,14 @@ window.KALENDER_DATEN = [
 "d": 27,
 "y": 1968,
 "name": "Lise Meitner"
+},
+{
+"s": "james-cook",
+"t": "geburt",
+"m": 11,
+"d": 7,
+"y": 1728,
+"name": "James Cook"
 },
 {
 "s": "lise-meitner",
@@ -1089,6 +1098,14 @@ window.KALENDER_DATEN = [
 "d": 22,
 "y": 2000,
 "name": "Emil Zátopek"
+},
+{
+"s": "ada-lovelace",
+"t": "tod",
+"m": 11,
+"d": 27,
+"y": 1852,
+"name": "Ada Lovelace"
 },
 {
 "s": "mark-twain",
@@ -1180,6 +1197,14 @@ window.KALENDER_DATEN = [
 "d": 9,
 "y": 1932,
 "name": "Roquia Sakhawat Hussain"
+},
+{
+"s": "ada-lovelace",
+"t": "geburt",
+"m": 12,
+"d": 10,
+"y": 1815,
+"name": "Ada Lovelace"
 },
 {
 "s": "alfred-nobel",

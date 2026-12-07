@@ -67,5 +67,6 @@ window.RAETSEL_DATEN = {
   'gutenberg': { name: 'Johannes Gutenberg', kurz: 'Gutenberg', namen: ['Johannes Gensfleisch', 'Johannes Gutenberg', 'Gutenberg', 'Gensfleisch', 'Johannes'], falsch: ['Nikolaus von Kues', 'Albrecht Pfister', 'William Caxton'] },
   'chiune-sugihara': { name: 'Chiune Sugihara', kurz: 'Sugihara', namen: ['Chiune Sugihara', 'Sugihara Chiune', 'Sugihara', 'Chiune', 'Sempo', 'Senpo'], falsch: ['Aristides de Sousa Mendes', 'Ho Feng-Shan', 'Carl Lutz'], zusatz: ['Curaçao'] },
   'norman-borlaug': { name: 'Norman Borlaug', kurz: 'Borlaug', namen: ['Norman Ernest Borlaug', 'Norman Borlaug', 'Borlaug', 'Norman'], falsch: ['Nikolai Wawilow', 'Paul Hermann Müller', 'Luther Burbank'] },
-  'kate-sheppard': { name: 'Kate Sheppard', kurz: 'Sheppard', namen: ['Katherine Wilson Sheppard', 'Catherine Wilson Malcolm', 'Kate Sheppard', 'Sheppard', 'Katherine', 'Kate'], falsch: ['Meri Te Tai Mangakahia', 'Vida Goldstein', 'Rose Scott'] }
+  'kate-sheppard': { name: 'Kate Sheppard', kurz: 'Sheppard', namen: ['Katherine Wilson Sheppard', 'Catherine Wilson Malcolm', 'Kate Sheppard', 'Sheppard', 'Katherine', 'Kate'], falsch: ['Meri Te Tai Mangakahia', 'Vida Goldstein', 'Rose Scott'] },
+  'ada-lovelace': { name: 'Ada Lovelace', kurz: 'Lovelace', namen: ['Augusta Ada King', 'Ada Augusta Lovelace', 'Ada Lovelace', 'Lovelace', 'Ada'], falsch: ['Mary Somerville', 'Jane Marcet', 'Anna Atkins'], zusatz: ['Babbage'] }
 };
