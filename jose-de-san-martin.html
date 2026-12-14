@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vier gegen einen: Ein Heer von rund 4.000 Mann liegt vor der Hauptstadt eines Vizekönigreichs, im Land warten fast 23.000 Gegner. Wie führst du diesen Krieg?">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Histogramm">
+<meta property="og:title" content="Histogramm — José de San Martín">
+<meta property="og:description" content="Vier gegen einen: Ein Heer von rund 4.000 Mann liegt vor der Hauptstadt eines Vizekönigreichs, im Land warten fast 23.000 Gegner. Wie führst du diesen Krieg?">
+<meta property="og:url" content="https://histogramm.me/jose-de-san-martin.html">
+<meta property="og:image" content="https://histogramm.me/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Histogramm — José de San Martín">
+<meta name="twitter:description" content="Vier gegen einen: Ein Heer von rund 4.000 Mann liegt vor der Hauptstadt eines Vizekönigreichs, im Land warten fast 23.000 Gegner. Wie führst du diesen Krieg?">
+<meta name="twitter:image" content="https://histogramm.me/og-image.png">
+<title>Histogramm — José de San Martín</title>
+<style>
+  :root {
+    --ink: #1a1814; --ink-muted: #5a574f; --ink-faint: #a09d94;
+    --paper: #f7f4ef; --paper-warm: #ede9e0;
+    --amber: #c4780a; --amber-light: #faeeda; --amber-dark: #7a4906;
+    --border: rgba(26,24,20,0.12); --border-strong: rgba(26,24,20,0.28);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font-family: 'Georgia', serif; min-height: 100vh; overflow-x: hidden; }
+  body::before { content: ''; position: fixed; top:0; left:0; right:0; bottom:0;
+    background-image: repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(26,24,20,0.035) 79px, rgba(26,24,20,0.035) 80px);
+    pointer-events: none; z-index: 0; }
+  header { position: relative; z-index: 1; border-bottom: 1px solid var(--border-strong); padding: 1.5rem 2rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+  .site-name { text-decoration: none; font-size: 1rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-muted); }
+  .back-link { font-size: 0.8rem; color: var(--ink-faint); text-decoration: none; }
+  .back-link:hover { color: var(--amber-dark); }
+  .hero { position: relative; z-index: 1; text-align: center; padding: 5rem 2rem 3rem; }
+  .date-stamp { font-size: clamp(2.4rem, 7vw, 5rem); font-weight: normal; letter-spacing: -0.02em; line-height: 1; color: var(--ink); margin-bottom: 0.4rem; }
+  .date-stamp span { color: var(--amber); }
+  .location-stamp { font-size: 1rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2.5rem; }
+  .hero-question { font-size: 1.35rem; color: var(--ink); max-width: 560px; margin: 0 auto; line-height: 1.55; font-style: italic; }
+  .progress-bar { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; gap: 0.75rem; padding: 1.5rem 2rem; }
+  .progress-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border-strong); transition: background 0.3s; }
+  .progress-dot.active { background: var(--amber); }
+  .progress-dot.done { background: var(--ink-muted); }
+  .progress-label { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0.5rem; }
+  main { position: relative; z-index: 1; max-width: 680px; margin: 0 auto; padding: 0 2rem 6rem; }
+  .scene { border: 1px solid var(--border-strong); border-radius: 2px; overflow: hidden; margin-bottom: 2rem; }
+  .scene-header { background: var(--ink); color: var(--paper); padding: 0.75rem 1.25rem; display: flex; align-items: center; justify-content: space-between; }
+  .scene-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.6; }
+  .scene-time { font-size: 0.8rem; font-family: 'Courier New', monospace; opacity: 0.8; }
+  .scene-body { background: white; padding: 1.75rem 1.5rem; line-height: 1.75; font-size: 1rem; color: var(--ink); border-bottom: 1px solid var(--border); }
+  .scene-body p + p { margin-top: 1rem; }
+  .scene-role { background: var(--amber-light); padding: 1rem 1.5rem; font-size: 1.15rem; color: var(--amber-dark); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.75rem; }
+  .role-label { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; opacity: 0.8; font-weight: bold; }
+  .wiki-link { display: inline-block; margin-top: 1rem; font-size: 0.82rem; color: var(--amber-dark); text-decoration: none; border-bottom: 1px solid var(--amber); padding-bottom: 1px; }
+  .wiki-link:hover { opacity: 0.75; }
+  .decisions-heading { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1rem; padding-top: 0.25rem; }
+  .decision-option { display: block; width: 100%; text-align: left; background: white; border: 1px solid var(--border-strong); border-radius: 2px; padding: 1rem 1.25rem; margin-bottom: 0.65rem; cursor: pointer; font-family: 'Georgia', serif; font-size: 0.95rem; color: var(--ink); line-height: 1.5; transition: border-color 0.15s, background 0.15s; position: relative; }
+  .decision-option:hover { border-color: var(--amber); background: var(--amber-light); }
+  .decision-option.selected { border-color: var(--amber); background: var(--amber-light); }
+  .decision-option.selected::after { content: '✓'; position: absolute; right: 1.25rem; top: 50%; transform: translateY(-50%); color: var(--amber); font-size: 1rem; }
+  .option-letter { display: inline-block; width: 1.4rem; font-size: 0.7rem; letter-spacing: 0.05em; color: var(--ink-faint); vertical-align: middle; margin-right: 0.25rem; }
+  .cta-row { margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+  .btn-primary { background: var(--ink); color: var(--paper); border: none; border-radius: 2px; padding: 0.8rem 2rem; font-family: 'Georgia', serif; font-size: 0.9rem; letter-spacing: 0.05em; cursor: pointer; transition: background 0.15s; }
+  .btn-primary:hover { background: #2e2b25; }
+  .btn-primary:disabled { opacity: 0.35; cursor: default; }
+  .cta-hint { font-size: 0.8rem; color: var(--ink-faint); font-style: italic; }
+  .result-panel { display: none; margin-top: 2rem; border: 1px solid var(--border-strong); border-radius: 2px; overflow: hidden; }
+  .result-panel.visible { display: block; }
+  .result-header { background: var(--paper-warm); border-bottom: 1px solid var(--border); padding: 0.75rem 1.25rem; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-muted); }
+  .result-body { background: white; padding: 1.25rem 1.5rem; }
+  .result-title { font-size: 1rem; color: var(--ink); margin-bottom: 1rem; font-style: italic; }
+  .bar-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem; font-size: 0.85rem; }
+  .bar-label { width: 1.5rem; color: var(--ink-faint); font-size: 0.7rem; flex-shrink: 0; text-align: center; }
+  .bar-track { flex: 1; height: 24px; background: var(--paper-warm); border-radius: 1px; overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; background: var(--ink-muted); transition: width 0.8s ease; border-radius: 1px; }
+  .bar-fill.highlight { background: var(--amber); }
+  .bar-pct { width: 2.8rem; text-align: right; font-size: 0.8rem; color: var(--ink-muted); font-family: 'Courier New', monospace; flex-shrink: 0; }
+  .bar-pct.highlight { color: var(--amber-dark); font-weight: bold; }
+  .result-narrative { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: 0.9rem; line-height: 1.7; color: var(--ink); }
+  .share-row { margin-top: 1.25rem; display: flex; align-items: center; gap: 0.75rem; }
+  .share-text { background: var(--paper-warm); border: 1px solid var(--border); border-radius: 2px; padding: 0.5rem 0.85rem; font-family: 'Courier New', monospace; font-size: 0.75rem; color: var(--ink-muted); flex: 1; }
+  .btn-share { background: none; border: 1px solid var(--border-strong); border-radius: 2px; padding: 0.5rem 1rem; font-family: 'Georgia', serif; font-size: 0.8rem; color: var(--ink); cursor: pointer; white-space: nowrap; transition: border-color 0.15s; }
+  .btn-share:hover { border-color: var(--amber); color: var(--amber-dark); }
+  .next-day-btn { display: none; width: 100%; background: none; border: 1px solid var(--border-strong); border-radius: 2px; padding: 1rem; font-family: 'Georgia', serif; font-size: 0.9rem; color: var(--ink-muted); cursor: pointer; margin-top: 1rem; transition: all 0.15s; letter-spacing: 0.05em; }
+  .next-day-btn:hover { border-color: var(--amber); color: var(--amber-dark); }
+  .next-day-btn.visible { display: block; }
+  .epilog { display: none; text-align: center; padding: 3rem 1.5rem; border: 1px solid var(--border-strong); border-radius: 2px; background: white; }
+  .epilog.visible { display: block; }
+  .epilog-date { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1.5rem; }
+  .epilog-title { font-size: 1.6rem; color: var(--ink); margin-bottom: 1.25rem; line-height: 1.3; }
+  .epilog-body { font-size: 0.95rem; line-height: 1.8; color: var(--ink-muted); max-width: 500px; margin: 0 auto 2rem; }
+  .epilog-cta { font-size: 0.8rem; color: var(--ink-faint); font-style: italic; margin-top: 1.5rem; }
+  .epilog-cta a { color: var(--amber-dark); }
+  footer { position: relative; z-index: 1; border-top: 1px solid var(--border); padding: 1.5rem 2rem; text-align: center; font-size: 0.75rem; color: var(--ink-faint); letter-spacing: 0.05em; }
+  @media (max-width: 600px) { header { padding: 1rem; } .hero { padding: 3rem 1.25rem 2rem; } main { padding: 0 1.25rem 4rem; } .date-stamp { font-size: 2.4rem; } }
+</style>
+<script src="streak.js"></script>
+</head>
+<body>
+
+<header>
+  <a class="site-name" href="index.html">Histogramm</a>
+  <a class="back-link" href="index.html">← Alle Histogramme</a>
+</header>
+
+<div class="hero">
+  <div class="date-stamp">Lima, <span>1821</span></div>
+  <div class="location-stamp">Hauptstadt des Vizekönigreichs</div>
+  <p class="hero-question">Dein Heer ist klein, der Gegner steht überall im Land. Wie führst du diesen Krieg?</p>
+</div>
+
+<div class="progress-bar" id="progressBar">
+  <span class="progress-label">Tag</span>
+  <div class="progress-dot active" id="dot1"></div>
+  <div class="progress-dot" id="dot2"></div>
+  <div class="progress-dot" id="dot3"></div>
+</div>
+
+<main>
+  <!-- MOMENT 1 -->
+  <div id="day1">
+    <div class="scene">
+      <div class="scene-header">
+        <span class="scene-label">Moment 1 · Vor der Stadt</span>
+        <span class="scene-time">Küste nördlich von Lima, Mai 1821</span>
+      </div>
+      <div class="scene-body">
+        <p>Du bist Oberbefehlshaber einer kleinen Befreiungsarmee: rund 4.000 Soldaten, dazu eine Flotte mit etwa 1.600 Mann, die dich vor einem Jahr von Chile aus an diese Küste gebracht hat. Im ganzen Land stehen dem Vizekönig fast 23.000 Mann zur Verfügung, verteilt auf Lima, den Norden, den Süden und das Hochland. Zwei Verhandlungsrunden mit ihm sind gescheitert.</p>
+        <p>Lima ist die wichtigste Stadt des spanischen Südamerikas und eine Hochburg der Krone. Im Hafen Callao liegt eine starke Festung, in den Bergen sammeln sich die königstreuen Truppen. Deine Offiziere drängen dich zu einer Entscheidung, Wochen im Lager kosten Vorräte und Zusammenhalt.</p>
+      </div>
+      <div class="scene-role">
+        <span class="role-label">Deine Rolle</span>
+        <span>Der Oberbefehlshaber der Befreiungsarmee</span>
+      </div>
+    </div>
+
+    <div class="decisions-heading">Deine Entscheidung</div>
+    <button class="decision-option" onclick="selectOption(1, 'A', this)"><span class="option-letter">A</span>Du greifst Lima und die Hafenfestung mit allen Truppen an, solange die königstreuen Einheiten verstreut im Land stehen.</button>
+    <button class="decision-option" onclick="selectOption(1, 'B', this)"><span class="option-letter">B</span>Du hältst die Stadt eingeschlossen, lässt Aufständische im Hinterland arbeiten und rückst nur ein, wenn die Bewohner dich selbst rufen.</button>
+    <button class="decision-option" onclick="selectOption(1, 'C', this)"><span class="option-letter">C</span>Du marschierst mit dem Heer ins Hochland, um die Hauptarmee des Vizekönigs dort zu stellen, und überlässt Lima der Blockade durch die Flotte.</button>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="submitBtn1" onclick="submitDay(1)" disabled>Entscheiden →</button>
+      <span class="cta-hint" id="hint1">Wähle eine Option</span>
+    </div>
+    <div class="result-panel" id="result1">
+      <div class="result-header">So hat die Welt entschieden — Moment 1</div>
+      <div class="result-body">
+        <p class="result-title" id="result1Title"></p>
+        <div id="bars1"></div>
+        <div class="result-narrative" id="narrative1"></div>
+        <div class="share-row">
+          <div class="share-text" id="shareText1"></div>
+          <button class="btn-share" onclick="copyShare(1)">Teilen</button>
+        </div>
+      </div>
+    </div>
+    <button class="next-day-btn" id="nextDay1" onclick="goToDay(2)">Weiter — Der Rücktritt →</button>
+  </div>
+
+  <!-- MOMENT 2 -->
+  <div id="day2" style="display:none">
+    <div class="scene">
+      <div class="scene-header">
+        <span class="scene-label">Moment 2 · Der Rücktritt</span>
+        <span class="scene-time">Lima, September 1822</span>
+      </div>
+      <div class="scene-body">
+        <p>Du bist seit gut einem Jahr Protektor des Landes und kehrst von einem zweitägigen Treffen unter vier Augen mit dem Befehlshaber des Heeres im Norden zurück. Eine Einigung über das weitere Vorgehen gab es nicht. In Lima hat unterdessen eine Erhebung deinen engsten Minister aus dem Amt gejagt, die Disziplin der Offiziere bröckelt, der Admiral hat mit seinen Schiffen das Land verlassen. Aus Buenos Aires kommt keine Hilfe, und das Hochland samt Cuzco ist weiter in der Hand der Königstreuen.</p>
+        <p>Heute tritt der Kongress zusammen, und alle Augen richten sich auf dich.</p>
+      </div>
+      <div class="scene-role">
+        <span class="role-label">Deine Rolle</span>
+        <span>Der Protektor, vor dem Kongress</span>
+      </div>
+    </div>
+
+    <div class="decisions-heading">Deine Entscheidung</div>
+    <button class="decision-option" onclick="selectOption(2, 'A', this)"><span class="option-letter">A</span>Du legst vor dem Kongress alle Ämter nieder, übergibst das Heer einem Obersten und verlässt das Land.</button>
+    <button class="decision-option" onclick="selectOption(2, 'B', this)"><span class="option-letter">B</span>Du bleibst Protektor und regierst mit Sondervollmachten weiter, bis der Krieg im Hochland gewonnen ist.</button>
+    <button class="decision-option" onclick="selectOption(2, 'C', this)"><span class="option-letter">C</span>Du übergibst dem Kongress die Regierung, behältst aber den Oberbefehl über das Heer, um den Krieg selbst zu Ende zu führen.</button>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="submitBtn2" onclick="submitDay(2)" disabled>Entscheiden →</button>
+      <span class="cta-hint" id="hint2">Wähle eine Option</span>
+    </div>
+    <div class="result-panel" id="result2">
+      <div class="result-header">So hat die Welt entschieden — Moment 2</div>
+      <div class="result-body">
+        <p class="result-title" id="result2Title"></p>
+        <div id="bars2"></div>
+        <div class="result-narrative" id="narrative2"></div>
+        <div class="share-row">
+          <div class="share-text" id="shareText2"></div>
+          <button class="btn-share" onclick="copyShare(2)">Teilen</button>
+        </div>
+      </div>
+    </div>
+    <button class="next-day-btn" id="nextDay2" onclick="goToDay(3)">Weiter — Die Rückkehr →</button>
+  </div>
+
+  <!-- MOMENT 3 -->
+  <div id="day3" style="display:none">
+    <div class="scene">
+      <div class="scene-header">
+        <span class="scene-label">Moment 3 · Die Rückkehr</span>
+        <span class="scene-time">Hafen am Río de la Plata, Anfang 1829</span>
+      </div>
+      <div class="scene-body">
+        <p>Sechs Jahre warst du in Europa. Du kehrst zurück, weil ein föderaler Gouverneur im Amt war, der dich vor Verfolgung geschützt hätte. Noch auf der Überfahrt erfährst du: Ein früherer Untergebener von dir, ein General, hat ihn gestürzt und erschießen lassen. Seitdem geht er mit Gewalt gegen die Anhänger der Föderalen vor, in den Provinzen erhebt sich Widerstand, den er nicht niederschlagen kann.</p>
+        <p>Dein Schiff liegt vor Buenos Aires. Der Putschist, der den Widerstand nicht brechen kann, bietet dir die Regierung der Provinz an. Gleichzeitig wissen die Föderalen, dass du ihnen nicht fernstehst. Dein Name zählt in beiden Lagern, und dein Ruhm als Befreier dreier Länder ist ungebrochen.</p>
+      </div>
+      <div class="scene-role">
+        <span class="role-label">Deine Rolle</span>
+        <span>Der Befreier, an Bord vor der Hafenstadt</span>
+      </div>
+    </div>
+
+    <div class="decisions-heading">Deine Entscheidung</div>
+    <button class="decision-option" onclick="selectOption(3, 'A', this)"><span class="option-letter">A</span>Du nimmst das Angebot an und übernimmst die Regierung der Provinz, um die Gewalt zu beenden und die Lager zu versöhnen.</button>
+    <button class="decision-option" onclick="selectOption(3, 'B', this)"><span class="option-letter">B</span>Du stellst dich auf die Seite der föderalen Gegner und übernimmst das Kommando über ihre Truppen gegen den Putschisten.</button>
+    <button class="decision-option" onclick="selectOption(3, 'C', this)"><span class="option-letter">C</span>Du gehst nicht an Land, lehnst ab und kehrst nach Europa zurück, um dich aus dem Streit herauszuhalten.</button>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="submitBtn3" onclick="submitDay(3)" disabled>Entscheiden →</button>
+      <span class="cta-hint" id="hint3">Wähle eine Option</span>
+    </div>
+    <div class="result-panel" id="result3">
+      <div class="result-header">So hat die Welt entschieden — Moment 3</div>
+      <div class="result-body">
+        <p class="result-title" id="result3Title"></p>
+        <div id="bars3"></div>
+        <div class="result-narrative" id="narrative3"></div>
+        <div class="share-row">
+          <div class="share-text" id="shareText3"></div>
+          <button class="btn-share" onclick="copyShare(3)">Teilen</button>
+        </div>
+      </div>
+    </div>
+    <button class="next-day-btn" id="nextDay3" onclick="showEpilog()">Epilog lesen →</button>
+  </div>
+
+  <!-- EPILOG -->
+  <div class="epilog" id="epilog">
+    <div class="known" id="known"></div>
+    <div class="epilog-date">Boulogne-sur-Mer, 1850</div>
+    <div class="epilog-title">Er befreite Länder und ging, bevor der Krieg zu Ende war.</div>
+    <div class="epilog-body">
+      <p>San Martín verließ Peru im September 1822 und Südamerika 1824. Der Krieg in Peru endete erst mit dem Sieg bei Ayacucho 1824, die letzte Festung in Callao fiel Anfang 1826. Er lebte danach in Brüssel, Paris und zuletzt in Boulogne-sur-Mer, fast blind und in Briefkontakt mit der Heimat.</p>
+      <p style="margin-top:1rem">Er starb am 17. August 1850. Sein Leichnam wurde am 29. Mai 1880 nach Buenos Aires überführt und in der Kathedrale beigesetzt. Heute gilt er in Argentinien, Chile und Peru als Nationalheld.</p>
+    </div>
+    <button class="btn-primary" onclick="location.href='index.html#weiter'" style="margin: 0 auto; display:block">Nächstes Histogramm →</button>
+    <p style="text-align:center; margin-top:0.75rem"><a href="index.html" style="font-size:0.8rem; color:var(--ink-faint)">oder alle Histogramme ansehen</a></p>
+    <p style="margin-top:1.5rem"><a class="wiki-link" href="https://de.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn" target="_blank" rel="noopener">Mehr zu José de San Martín auf Wikipedia →</a></p>
+    <p style="text-align:center; margin-top:1.75rem; font-size:0.78rem; color:var(--ink-faint)">Fehler entdeckt? <a href="fehler.html?s=jose-de-san-martin" style="color:var(--ink-muted)">Melden</a></p>
+  </div>
+</main>
+
+<footer>Histogramm — Wie hättest du entschieden? &nbsp;·&nbsp; © 2026</footer>
+
+<script>
+const state = { selections: {}, justifications: {} };
+const API_BASE = 'https://histogrammapi.wieskoenig.workers.dev';
+const SCENARIO_PREFIX = 'jose-de-san-martin';
+
+const results = {
+  1: {
+    A: { pct: 24, label: "Lima angegriffen" },
+    B: { pct: 49, label: "Stadt eingeschlossen, Einzug abgewartet" },
+    C: { pct: 27, label: "Ins Hochland marschiert" },
+    historical: 'B',
+    narratives: {
+      A: "Ein Angriff hätte schnell Klarheit gebracht, und die königstreuen Truppen standen tatsächlich verstreut. Doch das Heer zählte rund 4.000 Mann gegen fast 23.000 im Land, die Festung Real Felipe in Callao hielt noch bis in den Herbst 1821 durch, und Lima galt als Hochburg der Krone. Ein verlorener Sturm hätte die gesamte Expedition beendet, ein gewonnener hätte die Stadt gegen eine Besatzung eingenommen, die sich nicht befreit fühlte. Später zeigten die Niederlagen republikanischer Heere bei Ica im April 1822 und bei Torata und Moquegua im Januar 1823, wie riskant offene Feldschlachten gegen die königstreue Hauptarmee waren.",
+      B: "Genau das tat San Martín: Er hielt Lima eingeschlossen, ließ im Hinterland Aufstände und Überläufer vorbereiten und erzwang den Einzug nicht, weil er nicht als Eroberer erscheinen wollte. Der Vizekönig räumte die Stadt im Juni 1821, das königstreue Heer zog ins Hochland ab, und die Patrioten rückten ein. Die Bewohner schworen den Unabhängigkeitseid, am 28. Juli 1821 rief er die Unabhängigkeit aus. Der Krieg war damit nicht entschieden: Das Hochland blieb in königstreuer Hand.",
+      C: "Der Marsch ins Hochland hätte die Entscheidung dort gesucht, wo der Gegner stark war. Ein erster Vorstoß in die Berge unter Arenales war mit dem Sieg bei Cerro de Pasco zwar erfolgreich gewesen, doch die aufständischen Dörfer konnten den königstreuen Gegenangriffen nicht standhalten, und die erhofften Sklaven schlossen sich nicht in den erwarteten Zahlen an. Ein Heer von 4.000 Mann fern von Küste, Flotte und Nachschub hätte gegen die Truppen des Vizekönigs wenig Spielraum gehabt, und Lima wäre in königstreuer Hand geblieben."
+    }
+  },
+  2: {
+    A: { pct: 52, label: "Zurückgetreten und abgereist" },
+    B: { pct: 22, label: "Als Protektor weiterregiert" },
+    C: { pct: 26, label: "Oberbefehl behalten" },
+    historical: 'A',
+    narratives: {
+      A: "Genau das tat San Martín: Am 20. September 1822 legte er vor dem eben zusammengetretenen Kongress die Regierung nieder, übergab das Heer an Rudecindo Alvarado und verließ kurz darauf das Land. Warum, ist bis heute umstritten: Genannt werden die bröckelnde Disziplin, fehlende Mittel, die Rivalität zwischen Peruanern und Kolumbianern, die einem gemeinsamen Oberbefehl im Weg stand, und der Verlauf des Treffens im Norden, über das es weder Zeugen noch Protokoll gibt.",
+      B: "Sondervollmachten hätten die Lage kurzfristig stabilisieren können, und er selbst hielt eine sehr starke Autorität für nötig, um ein Auseinanderbrechen zu verhindern. Doch er wollte nicht als Diktator regieren. Außerdem fehlten die Mittel: Buenos Aires verweigerte jede Unterstützung, die Flotte war abgezogen, und die Offiziere gehorchten nur noch widerwillig. Eine Herrschaft ohne Rückhalt in Land und Armee hätte sich vor allem auf Zwang stützen müssen.",
+      C: "Der Oberbefehl allein hätte das Zivile abgegeben und die Truppe behalten. Aber gerade die Truppe war das Problem: Die Disziplin der Offiziere war angeschlagen, und er scheute harte Maßnahmen gegen sie. Ohne Unterstützung aus Buenos Aires, ohne Flotte und ohne eigene Reserven hätte er den Krieg im Hochland mit einem schwächeren Heer führen müssen. Dass auch ein Nachfolger an der Spitze es schwer hatte, zeigten die Niederlagen bei Torata und Moquegua im Januar 1823."
+    }
+  },
+  3: {
+    A: { pct: 27, label: "Regierung der Provinz übernommen" },
+    B: { pct: 27, label: "Föderale Truppen übernommen" },
+    C: { pct: 46, label: "Abgelehnt und zurückgekehrt" },
+    historical: 'C',
+    narratives: {
+      A: "Das Amt hätte ihm die Möglichkeit gegeben, die Gewalt zu beenden, und sein Name wurde in beiden Lagern geachtet. Aber er hielt die Lage für so weit eskaliert, dass sie nur durch die Zerstörung einer der beiden Parteien enden würde. Wer die Regierung aus den Händen des Mannes annahm, der einen föderalen Gouverneur hatte erschießen lassen, wäre von den Föderalen als Partei wahrgenommen worden, noch dazu in einer Regierung, die sich gegen den Aufstand der Provinzen nicht halten konnte.",
+      B: "Die föderale Seite hätte ihn als Feldherrn willkommen geheißen, und er hatte zu den Führern der Provinzen gute Beziehungen. Schon als Gouverneur in Cuyo hatte er den Krieg gegen die Spanier über die Bürgerkriege gestellt und zu beiden Seiten ein gutes Verhältnis gehalten. Ein Kommando in dem Bürgerkrieg hätte genau diese Linie aufgegeben. Das Land befriedete schließlich Juan Manuel de Rosas, dem San Martín später freundschaftliche Briefe schrieb.",
+      C: "Genau das tat San Martín: Er verließ das Schiff nicht, fuhr nach Montevideo zurück, lehnte das Angebot der Regierung ab und kehrte nach Brüssel zurück. Seine Begründung war, dass der Streit nur durch den Untergang einer der beiden Parteien enden werde und er sich an keiner von beiden beteiligen wolle.",
+    }
+  }
+};
+
+const sceneNames = { 1: "Vor der Stadt", 2: "Der Rücktritt", 3: "Die Rückkehr" };
+const scenarioTitle = "Histogramm José de San Martín 1821";
+
+function buildShareText(day, letter, pct) {
+  const info = results[day][letter];
+  const isHistorical = letter === results[day].historical;
+  const suffix = isHistorical ? " — wie er." : ".";
+  return `${scenarioTitle} · ${sceneNames[day]}: ${letter} (${pct}%) · ${info.label}${suffix}`;
+}
+
+function selectOption(day, letter, btn) {
+  const options = btn.parentElement.querySelectorAll('.decision-option');
+  options.forEach(o => o.classList.remove('selected'));
+  btn.classList.add('selected');
+  state.selections[day] = letter;
+  document.getElementById('submitBtn' + day).disabled = false;
+  document.getElementById('hint' + day).textContent = '';
+}
+
+async function submitDay(day) {
+  const letter = state.selections[day];
+  if (!letter) return;
+  const prefix = SCENARIO_PREFIX + '-moment' + day;
+
+  const submitBtn = document.getElementById('submitBtn' + day);
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Wird gezählt …';
+
+  const options = ['A', 'B', 'C'];
+  let counts = { A: 0, B: 0, C: 0 };
+
+  try {
+    await fetch(`${API_BASE}/vote?key=${prefix}-${letter}`, { method: 'POST' });
+    const res = await fetch(`${API_BASE}/results?prefix=${prefix}&_=${Date.now()}`);
+    const data = await res.json();
+    counts = { A: data.A || 0, B: data.B || 0, C: data.C || 0 };
+  } catch (err) {
+    console.error('API nicht erreichbar, Fallback genutzt', err);
+    const fb = results[day];
+    counts = { A: fb.A.pct, B: fb.B.pct, C: fb.C.pct };
+  }
+
+  const total = counts.A + counts.B + counts.C;
+  const pct = {};
+  options.forEach(opt => { pct[opt] = total > 0 ? Math.round((counts[opt] / total) * 100) : 0; });
+
+  const labels = results[day];
+  const narratives = results[day].narratives;
+
+  let barsHtml = '';
+  options.forEach(opt => {
+    const isChosen = opt === letter;
+    barsHtml += `
+      <div class="bar-row">
+        <span class="bar-label">${opt}</span>
+        <div class="bar-track"><div class="bar-fill ${isChosen ? 'highlight' : ''}" style="width:${pct[opt]}%"></div></div>
+        <span class="bar-pct ${isChosen ? 'highlight' : ''}">${pct[opt]}%</span>
+      </div>`;
+  });
+
+  const majorityOpt = options.reduce((a, b) => pct[a] > pct[b] ? a : b);
+  const isMajority = letter === majorityOpt;
+  const chosenLabel = labels[letter].label;
+  const titleText = total > 0
+    ? (isMajority ? `Du hast wie die Mehrheit entschieden — ${pct[letter]}% haben "${chosenLabel}" gewählt. (${total} Stimmen)`
+                  : `Du hast gegen die Mehrheit entschieden — nur ${pct[letter]}% haben "${chosenLabel}" gewählt. (${total} Stimmen)`)
+    : `Du bist die erste Stimme. Schau später wieder vorbei.`;
+
+  document.getElementById('result' + day + 'Title').textContent = titleText;
+  document.getElementById('bars' + day).innerHTML = barsHtml;
+  const narrEl = document.getElementById('narrative' + day);
+  narrEl.textContent = narratives[letter];
+  // Bei einer anderen Wahl zusätzlich erzählen, was historisch tatsächlich geschah.
+  const hist = results[day].historical;
+  if (hist && hist !== letter && narratives[hist]) {
+    let t = results[day].fact || narratives[hist].replace(/^Genau das (?:tat|taten|geschah|ist überliefert)\b[^:.—]{0,60}(?::|\.|\s—)\s*/, '');
+    t = t.charAt(0).toUpperCase() + t.slice(1);
+    const p = document.createElement('p');
+    p.style.marginTop = '0.9rem';
+    const b = document.createElement('strong');
+    b.textContent = 'Was tatsächlich geschah: ';
+    p.appendChild(b);
+    p.appendChild(document.createTextNode(t));
+    narrEl.appendChild(p);
+  }
+  document.getElementById('shareText' + day).textContent = buildShareText(day, letter, pct[letter]);
+  document.getElementById('result' + day).classList.add('visible');
+  setTimeout(() => document.getElementById('result' + day).scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+  submitBtn.textContent = 'Entscheiden →';
+  const nextBtn = document.getElementById('nextDay' + day);
+  if (nextBtn) nextBtn.classList.add('visible');
+  updateProgress(day);
+}
+
+function updateProgress(day) {
+  for (let i = 1; i <= 3; i++) {
+    const dot = document.getElementById('dot' + i);
+    if (i < day + 1) dot.classList.add('done');
+    if (i === day + 1) dot.classList.add('active');
+  }
+}
+
+function goToDay(day) {
+  document.getElementById('day' + (day - 1)).style.opacity = '0.6';
+  const next = document.getElementById('day' + day);
+  next.style.display = 'block';
+  setTimeout(() => next.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  const dot = document.getElementById('dot' + day);
+  if (dot) dot.classList.add('active');
+}
+
+function showEpilog() {
+  Streak.markPlayed('jose-de-san-martin');
+  document.getElementById('epilog').classList.add('visible');
+  setTimeout(() => document.getElementById('epilog').scrollIntoView({ behavior: 'smooth' }), 50);
+}
+
+function copyShare(day) {
+  const text = document.getElementById('shareText' + day).textContent + '\nhttps://histogramm.me' + location.pathname;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector(`#result${day} .btn-share`);
+    btn.textContent = 'Kopiert ✓';
+    setTimeout(() => { btn.textContent = 'Teilen'; }, 2000);
+  });
+}
+</script>
+<script src="known.js"></script>
+<script>Known.init({ prefix: SCENARIO_PREFIX, q: 'Kanntest du José de San Martín, bevor du gespielt hast?', story: false });</script>
+<script src="raetsel-daten.js"></script>
+<script src="raetsel.js"></script>
+</body>
+</html>

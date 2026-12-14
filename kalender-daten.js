@@ -189,14 +189,6 @@ window.KALENDER_DATEN = [
 "name": "Galileo Galilei"
 },
 {
-"s": "martin-luther",
-"t": "tod",
-"m": 2,
-"d": 18,
-"y": 1546,
-"name": "Martin Luther"
-},
-{
 "s": "michelangelo",
 "t": "tod",
 "m": 2,
@@ -237,6 +229,14 @@ window.KALENDER_DATEN = [
 "d": 22,
 "y": 1943,
 "name": "Sophie Scholl"
+},
+{
+"s": "jose-de-san-martin",
+"t": "geburt",
+"m": 2,
+"d": 25,
+"y": 1778,
+"name": "José de San Martín"
 },
 {
 "s": "daniel-kahneman",
@@ -794,6 +794,14 @@ window.KALENDER_DATEN = [
 "txt": "14. August 1843"
 },
 {
+"s": "jose-de-san-martin",
+"t": "tod",
+"m": 8,
+"d": 17,
+"y": 1850,
+"name": "José de San Martín"
+},
+{
 "s": "coco-chanel",
 "t": "geburt",
 "m": 8,
@@ -1058,14 +1066,6 @@ window.KALENDER_DATEN = [
 "d": 7,
 "y": 1878,
 "name": "Lise Meitner"
-},
-{
-"s": "martin-luther",
-"t": "geburt",
-"m": 11,
-"d": 10,
-"y": 1483,
-"name": "Martin Luther"
 },
 {
 "s": "astrid-lindgren",
