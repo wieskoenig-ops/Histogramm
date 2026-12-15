@@ -8,7 +8,7 @@
   :root {
     --ink: #1a1814;
     --ink-muted: #5a574f;
-    --ink-faint: #a09d94;
+    --ink-faint: #75726a;
     --paper: #f7f4ef;
     --amber: #c4780a;
     --amber-dark: #7a4906;
@@ -16,6 +16,15 @@
     --border-strong: rgba(26,24,20,0.28);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  }
   body { background: var(--paper); color: var(--ink); font-family: 'Georgia', serif; min-height: 100vh; }
   body::before {
     content: '';

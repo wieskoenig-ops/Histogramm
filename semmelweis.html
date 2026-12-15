@@ -20,12 +20,21 @@
 <title>Histogramm — Semmelweis</title>
 <style>
   :root {
-    --ink: #1a1814; --ink-muted: #5a574f; --ink-faint: #a09d94;
+    --ink: #1a1814; --ink-muted: #5a574f; --ink-faint: #75726a;
     --paper: #f7f4ef; --paper-warm: #ede9e0;
     --amber: #c4780a; --amber-light: #faeeda; --amber-dark: #7a4906;
     --border: rgba(26,24,20,0.12); --border-strong: rgba(26,24,20,0.28);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  }
   body { background: var(--paper); color: var(--ink); font-family: 'Georgia', serif; min-height: 100vh; overflow-x: hidden; }
   body::before { content: ''; position: fixed; top:0; left:0; right:0; bottom:0;
     background-image: repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(26,24,20,0.035) 79px, rgba(26,24,20,0.035) 80px);

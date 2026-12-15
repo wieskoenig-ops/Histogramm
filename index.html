@@ -28,7 +28,7 @@
   :root {
     --ink: #1a1814;
     --ink-muted: #5a574f;
-    --ink-faint: #a09d94;
+    --ink-faint: #75726a;
     --paper: #f7f4ef;
     --paper-warm: #ede9e0;
     --amber: #c4780a;
@@ -41,6 +41,15 @@
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  }
 
   body {
     background: var(--paper);
@@ -94,6 +103,7 @@
   }
 
   .hero-title {
+    font-weight: normal;
     font-size: clamp(2rem, 6vw, 3.2rem);
     line-height: 1.2;
     margin-bottom: 1rem;
@@ -345,7 +355,7 @@
 </header>
 
 <div class="hero">
-  <div class="hero-title">Dieselben Fragen.<br><span>Seit 2500 Jahren.</span></div>
+  <h1 class="hero-title">Dieselben Fragen.<br><span>Seit 2500 Jahren.</span></h1>
   <p class="hero-sub">Im Rückblick ist Geschichte eindeutig. Im Moment war sie es nie.</p>
   <p class="hero-sub" style="margin-top:1.25rem; font-style: normal; font-size: 0.92rem; opacity: 0.85;">
     Jedes <a href="ueber.html" class="hero-word">Histogramm</a> versetzt dich in einen echten Moment der Geschichte — als Person, die entscheiden muss, ohne zu wissen, wie es ausgeht. Drei kurze Entscheidungen, keine richtige Antwort. Am Ende siehst du, wie andere gewählt haben — und rätst, wer du warst.
